@@ -1,0 +1,12 @@
+customtkinter==6.0.0
+openpyxl==3.1.5
+pdfplumber==0.11.11
+pikepdf==10.18.3
+Pillow==13.0.0
+playwright==1.65.3
+pyHanko==0.38.2
+pypdf[crypto]==7.2.0
+pypdfium2==5.15.2
+python-docx==1.2.0
+python-pptx==1.0.2
+reportlab==5.1.3

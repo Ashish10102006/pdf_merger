@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.pdf
+*.pfx
+*.p12
+*.pem
+*.key
+*.log
+.env
